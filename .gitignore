@@ -1,0 +1,23 @@
+# Novel Director - Git Ignore
+
+# 用户小说项目目录（包含创作内容，不上传）
+projects/*
+
+# 但保留示例项目作为模板
+!projects/示例小说/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 编辑器文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 临时文件
+*.tmp
+*.temp
+.cache/
